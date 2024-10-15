@@ -1,1 +1,1 @@
-![User stories mockup](https://github.com/user-attachments/assets/500751df-a35e-4a8d-bd5c-df8a1cbc11eb)
+![JLGO IHON's team library-2](https://github.com/user-attachments/assets/bd42644c-6dbc-477e-b03c-3b9f9e6b253d)

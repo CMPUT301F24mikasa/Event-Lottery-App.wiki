@@ -1,0 +1,23 @@
+**Weekly Sprint**
+(Oct 15 - Oct 18)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |                                     |                                    |          |
+| Sankalpa| Complete 1-2 AdminDashboards User Stories |                                |          |
+| Brandon |                                     |                                    |          |
+| Meesha  | To create user profiles for entrants|                                    |          |
+| Aditi   | To create features for joining/unjoining wait list |                    |          |
+| Nikita  |                                     |                                    |          |
+
+**Weekly Sprint**
+(Oct 21 - Oct 25)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |                                     |                                    |          |
+| Sankalpa| Finish 3 USER stories for Admin     |                                    |          |
+| Brandon |                                     |                                    |          |
+| Meesha  |                                     |                                    |          |
+| Aditi   |                                     |                                    |          |
+| Nikita  |                                     |                                    |          |

@@ -1,0 +1,79 @@
+| **Notification**                                                                                      |                                                                                                       |
+|-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
+| - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - User                                                                                                 |
+|                                                                                                       | - Events                                                                                               |
+|                                                                                                       | - Settings                                                                                             |
+
+---
+
+| **Settings**                                                                                           |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Manage user-specific and event-specific settings, including notifications and device-based login preferences. | - User                                                                                                 |
+|                                                                                                        | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+
+---
+
+| **Admin**                                                                                              |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Manage all users and user profiles, and ensure the app follows its rules.                            | - User                                                                                                 |
+|                                                                                                        | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+
+---
+
+| **User Shuffler**                                                                                      |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Randomly select participants from an event's waiting list based on available slots.                  | - User                                                                                                 |
+| - Handle replacement selections when participants decline or cancel.                                   | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+
+---
+
+| **Events**                                                                                             |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Admins manage and update event details.                                                              | - User Shuffler                                                                                        |
+| - Handle the waiting list and facilitate the lottery selection process for participants.               | - Notification                                                                                         |
+|                                                                                                        | - Settings                                                                                             |
+|                                                                                                        | - Admin                                                                                                |
+
+---
+
+| **User**                                                                                               |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Manage user profiles, including personal information and preferences.                                | - Settings                                                                                             |
+| - Handle registration for events.                                                                      | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+
+---
+
+| **QR Code**                                                                                            |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Users can scan to view event details and join the waiting list.                                      | - User                                                                                                 |
+| - Hash data from the code will be stored in the organizers' database.                                  | - Events                                                                                               |
+|                                                                                                        | - Organizer                                                                                            |
+
+---
+
+| **Organizer**                                                                                          |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Manage events, including creating and updating event details.                                        | - User                                                                                                 |
+| - Oversee participant selection and communication.                                                     | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+|                                                                                                        | - QR Code                                                                                              |
+
+---
+
+| **Attendee**                                                                                           |                                                                                                       |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+| - Manage attendee-specific information.                                                                | - User                                                                                                 |
+| - Track registration and participation in events.                                                      | - Events                                                                                               |

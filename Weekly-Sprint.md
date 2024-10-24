@@ -5,7 +5,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                     |                                    |          |
 | Sankalpa| Complete 1-2 AdminDashboards User Stories |                                |          |
-| Brandon |                                     |                                    |          |
+| Brandon |To create organizer event creation screen|                                    |          |
 | Meesha  | To create user profiles for entrants|                                    |          |
 | Aditi   | To create features for joining/unjoining wait list |                    |          |
 | Nikita  |                                     |                                    |          |

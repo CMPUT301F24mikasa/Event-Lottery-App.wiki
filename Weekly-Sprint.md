@@ -18,6 +18,6 @@
 | Adnan   |                                     |                                    |          |
 | Sankalpa| Finish 3 user stories for Admin     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
 | Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
-| Meesha  |                                   | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02.                                 |          |
+| Meesha  | Create user profile functionality, including picture uploads and information update textedits.                                  | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
 | Aditi   |                                     |                                    |          |
 | Nikita  |                                     |                                    |          |

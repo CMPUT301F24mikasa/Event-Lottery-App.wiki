@@ -8,7 +8,7 @@
 | Brandon |To create organizer event creation screen|                                    |          |
 | Meesha  | To create user profiles for entrants|                                    |          |
 | Aditi   | To create layout for joining/unjoining wait list | XML files for Joining and unjoining waitlist                   |          |
-| Nikita  |                                     |                                    |          |
+| Nikita  |    Begin the organizer events, and the list associate with them, ie the user list for a waiting list for a certain event                                 |                                    |          |
 
 **Weekly Sprint**
 (Oct 21 - Oct 25)

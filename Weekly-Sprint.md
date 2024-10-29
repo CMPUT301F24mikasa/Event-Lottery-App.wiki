@@ -27,7 +27,7 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   |                                     |                                    |          |
+| Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile                                    |                                    |          |
 | Sankalpa|      |                                    |          |
 | Brandon |   |                             |          |
 | Meesha  |                                 |                            |          |

@@ -17,7 +17,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                     |                                    |          |
 | Sankalpa| Finish 3 USER stories for Admin     |                                    |          |
-| Brandon |                                     |                                    |          |
+| Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |                                    |          |
 | Meesha  |                                     |                                    |          |
 | Aditi   |                                     |                                    |          |
 | Nikita  |                                     |                                    |          |

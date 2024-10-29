@@ -27,7 +27,7 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile                                    |                                    |          |
+| Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile (also make necessary changes ro storyboard and annotate all arrows, plus nake transitions more clean)                                   |                                    |          |
 | Sankalpa|  Finish creating admin specific list of all events, images, and profiles    |                                    |          |
 | Brandon | Fix bugs for CreateEvent, Finish 2 user stories   |  CreateEventActivity, CreateFacilityProfile      |          |
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |

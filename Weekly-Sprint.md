@@ -7,7 +7,7 @@
 | Sankalpa| Complete 1-2 AdminDashboards User Stories |   Addressed feedback for project part 2 regarding CRC cards                             |          |
 | Brandon |To create organizer event creation screen|                                    |          |
 | Meesha  | To create user profiles for entrants|                                    |          |
-| Aditi   | To create features for joining/unjoining wait list |                    |          |
+| Aditi   | To create layout for joining/unjoining wait list | XML files for Joining and unjoining waitlist                   |          |
 | Nikita  |                                     |                                    |          |
 
 **Weekly Sprint**

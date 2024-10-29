@@ -31,5 +31,5 @@
 | Sankalpa|  Finish creating admin specific list of all events, images, and profiles    |                                    |          |
 | Brandon |   |                             |          |
 | Meesha  |                                 |                            |          |
-| Aditi   |                                     |                                    |          |
+| Aditi   | Finish screens for notification screen for user, and update storyboard                                 |                                    |          |
 | Nikita  |          Finish manage event list and finish the waiting list buttons, including sampling                           |                                    |          |

@@ -19,7 +19,7 @@
 | Sankalpa| Create the three screens for Admin manage events, manage images, manage profiles     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
 | Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
 | Meesha  | Create user profile functionality, including picture uploads and information update textedits.                                  | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
-| Aditi   | Create waitlist functionality for user (joining and unjoining the waitlist)                                   |                                    |          |
+| Aditi   | Create waitlist functionality for user (joining and unjoining the waitlist) | finished US 01.01.01 and US 01.01.02                                   |          |
 | Nikita  |                                     |                                    |          |
 
 **Weekly Sprint**

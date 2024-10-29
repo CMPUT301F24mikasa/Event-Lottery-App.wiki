@@ -16,7 +16,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                     |                                    |          |
-| Sankalpa| Finish 3 USER stories for Admin     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
+| Sankalpa| Finish 3 user stories for Admin     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
 | Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
 | Meesha  | Focus on user profile functionality, including all text button functionality and uploading pictures                                     | user profiles layout                                  |          |
 | Aditi   |                                     |                                    |          |

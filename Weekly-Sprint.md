@@ -17,7 +17,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   | Create facility deletion feature for admin, start planning for accept/decline/no response feature for notifications sent from organizer to user for joining an event                                  |  created facility deletion feature                                  |          |
 | Sankalpa| Create the three screens for Admin manage events, manage images, manage profiles     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
-| Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
+| Brandon |Create Event Activity, and Create facility profile |                             |          |
 | Meesha  | Create user profile layout                               | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
 | Aditi   | Create waitlist functionality for user (joining and unjoining the waitlist) | finished US 01.01.01 and US 01.01.02                                   |          |
 | Nikita  |   touch up the waitinglist and begin creating manage events                                  |                   created a user list and classes associated with them. including XMLs, same for the waiting list                 |          |
@@ -29,7 +29,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile                                    |                                    |          |
 | Sankalpa|  Finish creating admin specific list of all events, images, and profiles    |                                    |          |
-| Brandon |   |                             |          |
+| Brandon | Fix bugs for CreateEvent, Finish 2 user stories   |  CreateEventActivity, CreateFacilityProfile      |          |
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |
 | Aditi   | Finish screens for notification screen for user, and update storyboard                                 |                                    |          |
 | Nikita  |          Finish manage event list and finish the waiting list buttons, including sampling                           |                                    |          |

@@ -21,3 +21,15 @@
 | Meesha  | Create user profile functionality, including picture uploads and information update textedits.                                  | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
 | Aditi   |                                     |                                    |          |
 | Nikita  |                                     |                                    |          |
+
+**Weekly Sprint**
+(Oct 28 - Nov 1)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |                                     |                                    |          |
+| Sankalpa|      |                                    |          |
+| Brandon |   |                             |          |
+| Meesha  |                                 |                            |          |
+| Aditi   |                                     |                                    |          |
+| Nikita  |                                     |                                    |          |

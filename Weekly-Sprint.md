@@ -20,7 +20,7 @@
 | Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
 | Meesha  | Create user profile functionality, including picture uploads and information update textedits.                                  | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
 | Aditi   | Create waitlist functionality for user (joining and unjoining the waitlist) | finished US 01.01.01 and US 01.01.02                                   |          |
-| Nikita  |                                     |                                    |          |
+| Nikita  |   touch up the waitinglist and begin creating manage events                                  |                   created a user list and classes associated with them. including XMLs, same for the waiting list                 |          |
 
 **Weekly Sprint**
 (Oct 28 - Nov 1)
@@ -32,4 +32,4 @@
 | Brandon |   |                             |          |
 | Meesha  |                                 |                            |          |
 | Aditi   |                                     |                                    |          |
-| Nikita  |                                     |                                    |          |
+| Nikita  |          Finish manage event list and finish the waiting list buttons, including sampling                           |                                    |          |

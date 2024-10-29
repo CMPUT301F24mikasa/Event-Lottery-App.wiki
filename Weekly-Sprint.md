@@ -18,6 +18,6 @@
 | Adnan   |                                     |                                    |          |
 | Sankalpa| Finish 3 USER stories for Admin     |                                    |          |
 | Brandon | Fix any bugs for CreateEvent, Add update button if photo already uploaded, finish 2 user stories for organizer  |  Create Event Activity, and Create facility profile                            |          |
-| Meesha  |                                     |                                    |          |
+| Meesha  | Focus on user profile functionality, including all buttons and uploading pictures                                     | user profiles layout                                   |          |
 | Aditi   |                                     |                                    |          |
 | Nikita  |                                     |                                    |          |

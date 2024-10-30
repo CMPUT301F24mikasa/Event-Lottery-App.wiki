@@ -16,7 +16,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   | Create facility deletion feature for admin, start planning for accept/decline/no response feature for notifications sent from organizer to user for joining an event                                  |  created facility deletion feature                                  |          |
-| Sankalpa| Create the three screens for Admin manage events, manage images, manage profiles     | Added functionality for upload picture. Added input validation for creating event input fields                                   |          |
+| Sankalpa| Create the three screens for Admin manage events, manage images, manage profiles     | Added functionality for upload picture (02.04.01, 02.04.02). Added input validation for creating event input fields                                   |          |
 | Brandon |Create Event Activity, and Create facility profile |                             |          |
 | Meesha  | Create user profile layout                               | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
 | Aditi   | Create waitlist functionality for user (joining and unjoining the waitlist) | almost done US 01.01.01 and US 01.01.02                                   |          |

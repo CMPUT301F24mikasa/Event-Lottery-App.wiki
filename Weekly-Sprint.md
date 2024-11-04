@@ -28,7 +28,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile (also make necessary changes ro storyboard and annotate all arrows, plus nake transitions more clean)                                   |                                    |          |
-| Sankalpa|  Finish creating admin specific list of all events, images, and profiles (US 03.01.01, US 03.03.01)   |                                    |          |
+| Sankalpa|  Finish creating admin specific list of all events, images, and profiles (US 03.01.01, US 03.03.01)   |  Remove events and browse events                                  |          |
 | Brandon |  US 02.02.01, US 02.03.01, Add update button. Add ability to manage profile after creation  |  CreateEventActivity, CreateFacilityProfile      |          |
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |
 | Aditi   | Finish screens for notification screen for user, and update storyboard                                 |                                    |          |

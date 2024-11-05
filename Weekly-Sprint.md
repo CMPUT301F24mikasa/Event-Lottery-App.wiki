@@ -43,7 +43,7 @@
 | Adnan   |                                 |                                    |          |
 | Sankalpa|      |                               |          |
 | Brandon | |                             |          |
-| Meesha  |                               |                           |          |
+| Meesha  | Work on user sign up function                                 |                           |  QR code Scanner for user events (layout + functionality), finished            |
 | Aditi   | |                                  |          |
 | Nikita  |                         |                                 |          |
 

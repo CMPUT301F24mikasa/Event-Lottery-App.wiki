@@ -41,7 +41,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                 |                                    |          |
-| Sankalpa|      |                               |  US 03.01.01, US 03.04.01, US 03.05.01, US 03.02.01        |
+| Sankalpa|  US 03.03.01, US 03.06.01, help with UML diagrams and javadocs    |    US 03.01.01, US 03.04.01, US 03.05.01, US 03.02.01                           |         |
 | Brandon | Fix any glitches in regards to Main| All assigned user stories                |          |
 | Meesha  | user sign up for event functionality                                 |                           |  QR code scanner which takes you to event details          |
 | Aditi   | |                                  |          |

@@ -42,7 +42,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                 |                                    |          |
 | Sankalpa|      |                               |          |
-| Brandon | |                             |          |
+| Brandon | Fix any glitches in regards to Main| All assigned user stories                |          |
 | Meesha  | user sign up for event functionality                                 |                           |  QR code scanner which takes you to event details          |
 | Aditi   | |                                  |          |
 | Nikita  |                         |                                 |          |

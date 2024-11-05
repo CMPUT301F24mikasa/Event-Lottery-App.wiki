@@ -33,3 +33,17 @@
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |
 | Aditi   | Finish screens for notification screen for user, and update storyboard                                 |                                    |          |
 | Nikita  |          Finish manage event list and finish the waiting list buttons, including sampling                           |                                    |          |
+
+
+**Weekly Sprint**
+(Oct 21 - Oct 25)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |                                 |                                    |          |
+| Sankalpa|      |                               |          |
+| Brandon | |                             |          |
+| Meesha  |                               |                           |          |
+| Aditi   | |                                  |          |
+| Nikita  |                         |                                 |          |
+

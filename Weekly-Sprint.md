@@ -31,7 +31,7 @@
 | Sankalpa|  Finish creating admin specific list of all events, images, and profiles (US 03.01.01, US 03.03.01)   |  Remove events and browse events                                  |          |
 | Brandon |  US 02.02.01, US 02.03.01, Add update button. Add ability to manage profile after creation  |  CreateEventActivity, CreateFacilityProfile      |          |
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |
-| Aditi   | Finish screens for notification screen for user, and update storyboard                                 |                                    |          |started notification activity and UML
+| Aditi   | Finish screens for notification screen for user, and update storyboard |started notification activity and UML                                    |          |
 | Nikita  |          Finish manage event list and finish the waiting list buttons, including sampling                           |             Debugging and helping others write their code just so I can begin my part                        |        |
 
 

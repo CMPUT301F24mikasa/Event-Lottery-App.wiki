@@ -44,6 +44,6 @@
 | Sankalpa|  US 03.03.01, US 03.06.01, help with UML diagrams and javadocs    |    US 03.01.01, US 03.04.01, US 03.05.01, US 03.02.01                           |         |
 | Brandon | User docs, testing, save event poster to refer back to | View waiting list             |          |
 | Meesha  | user sign up for event functionality                                 |   QR code scanner which takes you to event details, javadoc comments, test cases                         |           |
-| Aditi   |Finish the user notification functionality and finish the UML |                                 |          |
+| Aditi   |Finish the user notification functionality and finish the UML, user docs and testing |                                 |          |
 | Nikita  |           finish the sampling and notifications              |                                 |          |
 

@@ -7,3 +7,6 @@
 | Monday, October 28    | 12pm-12:30pm | - Ensure removal of branches after they’ve been merged                                                                       |
 | Tuesday, October 29   | Lab Time | - Update team members working on each user story in Product Backlog<br> - Add missing user stories from storyboard<br> - Update TA feedback |
 | Tuesday, November 5   | Lab Time | - Make the admin button disappear if the device is not an admin<br> - Git user cleanup: delete branches<br> - Implement save image feature for event poster<br> - Implement delete feature for manage facility<br> - Address TA feedback on storyboard, UI mockup<br> - Complete code documentation |
+| Wednesday, November 6   | Pick a new user and QR code scanner; plan to implement the user profile creation prompt upon unregistered user opening the app|
+| Thursday, November 7   | did JUnit testing; events signed up for finalised; final list and navigation for organiser screens done; overall app navigation done; major codes merged into one; UML, Storyboard Updates, and CRC cards update started; addressed TA feedbacks|
+| Friday, November 8   | Meeting Minutes between Tuesday and Friday including all members: 27 hours; UML, Storyboard Updates, and CRC cards update finished; updated the Project folder and Javadocs |

@@ -19,9 +19,10 @@
 | **Admin**                                                                                              |                                                                                                       |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
-| - Manage all users and user profiles, and ensure the app follows its rules.                            | - User                                                                                                 |
-|                                                                                                        | - Events                                                                                               |
-|                                                                                                        | - Notification                                                                                         |
+| - Manage all profiles, events, facilities, images, and ensure the app follows its rules.                            | - User                                                                                                 |
+|                                                                                                        | - Events                                                                                               |                                                                                                        | - Images
+|.                                                                                                       | - Facilities
+|                                                                                                        | - Notification                                                                                         |                                                                                                        | - Profile
 
 ---
 

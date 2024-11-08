@@ -1,7 +1,8 @@
 | Date                  | Meeting Time  | Meeting Notes                                                                                                                 |
 |-----------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------|
 | Friday, October 4     | 12pm - 1pm   | - Discussed Figma parts and assigned who should work on each part                                                        |
-|Saturday, October 12| 8pm-9pm| Discussed storyboard in parts (design, style, how the screens should be designed|
+|Saturday, October 12| 8pm-9pm| -Discussed storyboard in parts (design, style, how the screens should be designed|
+|Monday October 14| Discord (6pm-1am)| -Working on storyboard and user mockup|
 | Tuesday, October 15   | Lab Time | - Peer evaluation forms due tomorrow at 4pm<br> - Project part 3 due on November 1st<br> - Projects will be marked by Tina and another TA<br> - Goal for the week: divide user stories based on design<br> - About 6 user stories per team member<br> - For each user story, create a branch, and delete the local branch after completion |
 | Tuesday, October 22   | Lab Time | - Create CRC Cards on Wiki<br> - Add sprint planning on Wiki<br> - Don’t push Gradle; add Gradle files to `.gitignore`       |
 | Monday, October 28    | 12pm-12:30pm | - Ensure removal of branches after they’ve been merged                                                                       |

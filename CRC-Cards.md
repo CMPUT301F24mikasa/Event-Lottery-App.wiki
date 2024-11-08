@@ -222,8 +222,8 @@
 ## AdminActivity
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Admin-specific activity for managing users and events.                                               | - UserProfileManager                                                                                   |
-|                                                                                                        | - EventManager                                                                                         |
+| - Admin-specific activity for managing users, facilities and events.                                               | - UserProfileManager                                                                                   |
+|                                                                                                        | - ManageProfileActivity                                                                                        |                                                                                                        | - ManageFacilitiesActivity
 
 ---
 

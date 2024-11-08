@@ -15,7 +15,7 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   | Create facility deletion feature for admin, start planning for accept/decline/no response feature for notifications sent from organizer to user for joining an event                                  |  created facility deletion feature                                  |          |
+| Adnan   | Create facility deletion feature for admin, start planning for accept/decline/no response feature for notifications sent from organizer to user for joining an event                                  |  created facility deletion feature - long press delete | plan to change from long-press to custom list view item with a delete button         |
 | Sankalpa| Create the three screens for Admin manage events, manage images, manage profiles     | Added functionality for upload picture (02.04.01, 02.04.02). Added input validation for creating event input fields                                   |          |
 | Brandon |Create Event Activity, and Create facility profile |                             |          |
 | Meesha  | Create user profile layout                               | QR code Scanner for user events (layout + functionality), finished US 01.06.01 and US 01.06.02. Also created user profile layout.                             |          |
@@ -27,7 +27,7 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile (also make necessary changes ro storyboard and annotate all arrows, plus nake transitions more clean)                                   |                                    |          |
+| Adnan   | Finish the response feature for  user to respond to an invite to join message by organizer, and also the auto-profile picture creation feature for the user profile (also make necessary changes ro storyboard and annotate all arrows, plus nake transitions more clean)                                   | delegated tasks, start redesigning the nav bar based on TA comments                                   |          |
 | Sankalpa|  Finish creating admin specific list of all events, images, and profiles (US 03.01.01, US 03.03.01)   |  Remove events and browse events                                  |          |
 | Brandon |  US 02.02.01, US 02.03.01, Add update button. Add ability to manage profile after creation  |  CreateEventActivity, CreateFacilityProfile      |          |
 | Meesha  | Finish functionality for user profile, including uploading user profile picture and information                                |                            |          |

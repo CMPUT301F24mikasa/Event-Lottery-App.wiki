@@ -19,7 +19,7 @@
 ## Admin
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage all users and user profiles, and ensure the app follows its rules.                            | - User                                                                                                 |
+| - Manage all events, profiles, images, and ensure the app follows its rules.                            | - User                                                                                                 |
 |                                                                                                        | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 

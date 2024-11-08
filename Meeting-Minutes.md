@@ -6,3 +6,6 @@
 | Monday, October 28    | - Ensure removal of branches after they’ve been merged                                                                       |
 | Tuesday, October 29   | - Update team members working on each user story in Product Backlog<br> - Add missing user stories from storyboard<br> - Update TA feedback |
 | Tuesday, November 5   | - Make the admin button disappear if the device is not an admin<br> - Git user cleanup: delete branches<br> - Implement save image feature for event poster<br> - Implement delete feature for manage facility<br> - Address TA feedback on storyboard, UI mockup<br> - Complete code documentation |
+| Wednesday, November 6   | |
+| Thursday, November 7   | |
+| Friday, November 8   |  |

@@ -47,3 +47,14 @@
 | Aditi   |Finish the user notification functionality and finish the UML, user docs and testing | ViewEventActivity, ViewEventsJoined, UnJoinEvents, EventsJoinedActivity, EventsJoinedAdapater, Storyboard, User Mockup and UML                                 |          |
 | Nikita  |           finish the sampling and notifications              |           helped fix qr code infinite scan, created notifcations and their responses and sending notifications, adjusted the manage event list and its buttons, you can delete and view and much more, created sampling and its functions, created selected and cancelled list, integrated all of that with the firebase database, created final list and implemented transitions, adjusted buttons. created Junit tests, helped debug, created managewaitlist. helped with mergin the code with adnan. TLDR: Most of the organizer and more than half the notifications including sending and responding to them and its functions concerning event and lists, viewing list, navigation across, notifications, for more go read project user stories, or check the updated story board for event and notification parts. Helped debug gradle issues.                   |     All I wish to finish is the admin manageevents, but otherwise mostly done, but I am struggling with the Junit test   |
 
+**Weekly Sprint**
+(Nov 18 - Nov 22)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |                                    |    |         |
+| Sankalpa|  | manage events (image events) as well                               |  UML, CRC cards, admin manage profiles, images (profiles)        |
+| Brandon ||                                    |          |
+| Meesha  | |                                    |          |
+| Aditi   |  |                  |          |
+| Nikita  |                                  |                                    |          |

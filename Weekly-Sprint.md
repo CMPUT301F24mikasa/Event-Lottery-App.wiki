@@ -53,7 +53,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                    |    |         |
-| Sankalpa| manage events (image events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
+| Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
 | Brandon ||                                    |          |
 | Meesha  | |                                    |          |
 | Aditi   |  |                  |          |

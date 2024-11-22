@@ -54,7 +54,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |                                    |    |         |
 | Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
-| Brandon ||                                    |          |
+| Brandon |Add ability to save event poster activity as an image|      Javadocs HTML generation and bug fixes      |          |
 | Meesha  | |                                    |          |
 | Aditi   |  |                  |          |
 | Nikita  |                                  |                                    |          |

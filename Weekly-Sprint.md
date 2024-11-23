@@ -52,7 +52,7 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   |                                    |    |         |
+| Adnan   | find bugs and update new issues in Project BackLog and add missing user stories | updated new issues |         |
 | Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
 | Brandon |Add ability to save event poster activity as an image, CreateEventActivity UI fixes|      Javadocs HTML generation and bug fixes      |          |
 | Meesha  | |                                    |          |

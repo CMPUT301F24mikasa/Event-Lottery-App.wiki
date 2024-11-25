@@ -57,4 +57,4 @@
 | Brandon |Add ability to save event poster activity as an image, CreateEventActivity UI fixes|      Javadocs HTML generation and bug fixes      |          |
 | Meesha  | |                                    |          |
 | Aditi   |  |                  |          |
-| Nikita  |                                  |                                    |          |
+| Nikita  |Plan to start addressing issues in manage events and other slight things, and begin writing Junit|                                    |          |

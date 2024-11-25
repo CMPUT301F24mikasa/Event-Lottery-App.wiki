@@ -56,5 +56,5 @@
 | Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
 | Brandon |Add ability to save event poster activity as an image, CreateEventActivity UI and back button fixes|      Javadocs HTML generation and bug fixes      |          |
 | Meesha  | |                                    |          |
-| Aditi   |  |                  |          |
+| Aditi   |Implement unjoin feature and work on remaining issues  | unjoin feature                 |          |
 | Nikita  |Plan to start addressing issues in manage events and other slight things, and begin writing Junit|                                    |          |

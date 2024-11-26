@@ -58,3 +58,15 @@
 | Meesha  | |                                    |          |
 | Aditi   |Implement unjoin feature and work on remaining issues  | unjoin feature                 |          |
 | Nikita  |Plan to start addressing issues in manage events and other slight things, and begin writing Junit|                                    |          |
+
+**Weekly Sprint**
+(Nov 25 - Nov 29)
+
+| Name    | Plan to do                          | What's Finished                    | Review   |
+|---------|-------------------------------------|------------------------------------|----------|
+| Adnan   |  |  |         |
+| Sankalpa|    |                   |        |
+| Brandon ||          |          |
+| Meesha  | |                                    |          |
+| Aditi   | | |          |
+| Nikita  ||                                    |          |

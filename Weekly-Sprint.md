@@ -56,7 +56,7 @@
 | Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
 | Brandon |Add ability to save event poster activity as an image, CreateEventActivity UI and back button fixes|      Javadocs HTML generation and bug fixes      |          |
 | Meesha  |delete notifications button |bug fixes, home screen greeting, back button, remove facility profile image                                      |         |
-| Aditi   |Implement unjoin feature and work on remaining issues  | unjoin feature                 |          |
+| Aditi   |Implement unjoin feature and work on remaining issues  | unjoin feature, bug fixes, Improvement/UI issues               |          |
 | Nikita  |Plan to start addressing issues in manage events and other slight things, and begin writing Junit|                                    |          |
 
 **Weekly Sprint**
@@ -68,5 +68,5 @@
 | Sankalpa| Update UML, CRC cards addressing feedback from part 3. Assist with UI clean up for consistency across all screens   |                   All Admin User Stories as well as Admin Privilege feature. Added Home button in navigation bar as well as added functional and consistent back button across several screens. |   |
 | Brandon ||          |          |
 | Meesha  |update home screen for a more personalized experience (currently pretty blank(, more bug fixes, assist with updating storyboard and mockup  | delete notifications bug fix                                   |          |
-| Aditi   | | |          |
+| Aditi   |update UML, storyboard, and mockup | |          |
 | Nikita  ||                                    |          |

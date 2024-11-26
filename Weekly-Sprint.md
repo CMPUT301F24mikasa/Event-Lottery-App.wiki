@@ -55,7 +55,7 @@
 | Adnan   | find bugs and update new issues in Project BackLog and add missing user stories | updated new issues and missing user stories |         |
 | Sankalpa| Add admin verification check and manage events (image of events) as well   | UML, CRC cards, admin manage profiles, images (profiles)                    |        |
 | Brandon |Add ability to save event poster activity as an image, CreateEventActivity UI and back button fixes|      Javadocs HTML generation and bug fixes      |          |
-| Meesha  | | bug fixes, home screen greeting, back button, remove facility profile image                                   |   delete notifications button       |
+| Meesha  |bug fixes, home screen greeting, back button, remove facility profile image |         delete notifications button                             |   delete notifications button       |
 | Aditi   |Implement unjoin feature and work on remaining issues  | unjoin feature                 |          |
 | Nikita  |Plan to start addressing issues in manage events and other slight things, and begin writing Junit|                                    |          |
 

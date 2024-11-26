@@ -65,7 +65,7 @@
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |  |  |         |
-| Sankalpa|    |                   |        |
+| Sankalpa| Update UML, CRC cards addressing feedback from part 3. Assist with UI clean up for consistency across all screens   |                   | All Admin User Stories as well as Admin Privilege feature. Added Home button in navigation bar as well as added functional and consistent back button across several screens.       |
 | Brandon ||          |          |
 | Meesha  | |                                    |          |
 | Aditi   | | |          |

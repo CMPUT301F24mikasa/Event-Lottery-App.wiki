@@ -66,7 +66,7 @@
 |---------|-------------------------------------|------------------------------------|----------|
 | Adnan   |  |  |         |
 | Sankalpa| Update UML, CRC cards addressing feedback from part 3. Assist with UI clean up for consistency across all screens   |                   All Admin User Stories as well as Admin Privilege feature. Added Home button in navigation bar as well as added functional and consistent back button across several screens. |   |
-| Brandon ||          |          |
+| Brandon |ManageEvent edit bug|Ability to save EventPoster as an image. Update qrHash for event. Back button bug fixes for EventPoster and CreateEvent, Check for text input before allowing for event creation |          |
 | Meesha  |update home screen for a more personalized experience (currently pretty blank(, more bug fixes, assist with updating storyboard and mockup  | delete notifications bug fix                                   |          |
 | Aditi   |update UML, storyboard, and mockup | |          |
 | Nikita  ||                                    |          |

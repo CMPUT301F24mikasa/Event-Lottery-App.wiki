@@ -64,9 +64,9 @@
 
 | Name    | Plan to do                          | What's Finished                    | Review   |
 |---------|-------------------------------------|------------------------------------|----------|
-| Adnan   |  |  |         |
+| Adnan   | fix user profile remove image button, change random-pic upload to auto-pic generation for user profile, complete geo-location user stories, help with Unit tests | fixed remove image button in user profile, completed auto-pic generation |         |
 | Sankalpa| Update UML, CRC cards addressing feedback from part 3. Assist with UI clean up for consistency across all screens   |                   All Admin User Stories as well as Admin Privilege feature. Added Home button in navigation bar as well as added functional and consistent back button across several screens. |   |
-| Brandon |   JUnit, ManageEvent edit button bug fix|Ability to save EventPoster as an image. Update qrHash for event. Back button bug fixes for EventPoster and CreateEvent, Check for text input before allowing for event creation |          |
+| Brandon |   JUnit, ManageEvent edit button bug fix|Ability to save EventPoster as an image. Update qrHash for event. Back button bug fixes for EventPoster and CreateEvent, Check for text input before allowing for event creation, fix save event poster |          |
 | Meesha  |update home screen for a more personalized experience (currently pretty blank(, more bug fixes, assist with updating storyboard and mockup  | delete notifications bug fix                                   |          |
 | Aditi   |update UML, storyboard, and mockup |Unjoin feature, reload notifications button visibility |          |
 | Nikita  |junit and changing the username to actual name and fixing deleting user from waitlist  |                                    |          |

@@ -1,1 +1,1 @@
-**This page is where we Address TA Feedback from Part 3**
+**This page is where we highlight our changes in response to TA Feedback from Part 3**

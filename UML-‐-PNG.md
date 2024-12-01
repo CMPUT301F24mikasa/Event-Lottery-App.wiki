@@ -1,1 +1,1 @@
-![UML drawio-3](https://github.com/user-attachments/assets/9460463c-dfbe-4de0-8e07-9e5e2332306f)
+![Event Lottery App UML](https://github.com/user-attachments/assets/2965f7e0-af90-4163-9411-44eb8ac24a75)

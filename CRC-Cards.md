@@ -1,7 +1,7 @@
 | **Main Activity**                                                                                      |                                                                                                       |
 |-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
-| - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - User                                                                                                 |
+| - Manages the main UI Home Screen and the navigation bar at the bottom | - User                                                                                                 |
 |                                                                                                       | - Events                                                                                               |
 |                                                                                                       | - Settings                                                                                             |
 

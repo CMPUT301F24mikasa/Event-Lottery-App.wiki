@@ -22,7 +22,7 @@
 ### **Settings**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage user-specific and event-specific settings, including notifications. | - User                                                                                                 | 
+| - Manage user-specific and event-specific settings, including notifications. | - UserProfile                                                                                                 | 
 |                                                                                                        | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 

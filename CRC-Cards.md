@@ -3,7 +3,7 @@
 | **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
 | - Manages the main UI Home Screen and the navigation bar at the bottom | - User                                                                                                 |
 |                                                                                                       | - Events                                                                                               |
-|                                                                                                       | - Settings                                                                                             |
+|                                                                                                       | - Admin                                                                                            |
 
 ---
 

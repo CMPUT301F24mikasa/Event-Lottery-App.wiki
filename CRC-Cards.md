@@ -31,7 +31,7 @@
 ### **Organizer**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage events, including creating and updating event details.                                        | - User                                                                                                 |
+| - Manage events, including creating and updating event details.                                        | - UserProfile                                                                                                 |
 | - Oversee participant selection and communication.                                                     | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 |                                                                                                        | - QR Code                                                                                              |

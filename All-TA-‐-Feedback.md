@@ -8,3 +8,4 @@
 | Code base/prototype | "Occasional spots of poor style"              | Effort has been put in to improve code readability and reusability     |
 | Code base/prototype   | "Some commented out or unreachable code present"| All commented out or unreachable code is removed |
 | Documentation | "their corresponding Javadoc comments are not available as HTML files in the repository"              | JavaDoc HTML interface can be found [here](https://github.com/CMPUT301F24mikasa/Event-Lottery-App/tree/main/CMPUT301F24mikasa/app/docs)    |
+| Test Cases | "The test code is not in the source repository" | The test code can be found here | 

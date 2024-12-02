@@ -38,7 +38,7 @@
 | **Events**                                                                                             |                                                                                                       |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
-| - Admins manage and update event details.                                                              | - User Shuffler                                                                                        |
+| - Organizers manage and update event details.                                                              | - User Shuffler                                                                                        |
 | - Handle the waiting list and facilitate the lottery selection process for participants.               | - Notification                                                                                         |
 |                                                                                                        | - Settings                                                                                             |
 |                                                                                                        | - Admin                                                                                                |

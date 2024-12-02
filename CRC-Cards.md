@@ -72,7 +72,7 @@
 ### **Entrant**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage self profiles, including personal information such as name, email, and phone number.                                | - Settings                                                                                             |
+| - Manage self profiles, including personal information such as name, email, and phone number. As well as profile images                                | - Settings                                                                                             |
 | - Handle registration for events.                                                                      | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 
@@ -112,5 +112,7 @@
 | - Hold Image data for profile images, event posters, and facility images                   | - UserProfile                                                                                              |
 |                        | - Events                                                                                         |
 |                                                                                                        | - Facility                                                                                              |
+
+
 
 

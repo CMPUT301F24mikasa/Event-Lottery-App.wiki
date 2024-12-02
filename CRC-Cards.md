@@ -1,9 +1,10 @@
-| **Main Activity**                                                                                      |                                                                                                       |
-|-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
-| - Manages the main UI Home Screen and the navigation bar at the bottom | - UserProfile                                                                                                 | 
-|- Handles Admin Verification through deviceID | - Events                                                                                               |
-|                                                                                                   | - Admin                                                                                            | | - Organizer |
+| **Main Activity**                                 | **Collaborators**                     |
+|--------------------------------------------------|---------------------------------------|
+| - Manages the main UI Home Screen and the navigation bar at the bottom | - UserProfile                        |
+| - Handles Admin Verification through deviceID    | - Events                             |
+|                                                  | - Admin                              |
+|                                                  | - Organizer                          |
+
 ---
 
 

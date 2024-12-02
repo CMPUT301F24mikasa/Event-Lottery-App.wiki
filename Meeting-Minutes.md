@@ -11,6 +11,7 @@
 | Wednesday, November 6   | discord(7 hours) |Pick a new user and QR code scanner; plan to implement the user profile creation prompt upon unregistered user opening the app|
 | Thursday, November 7   | discord(9 hours) |-did JUnit testing<br> -events signed up for finalised<br> -final list and navigation for organiser screens done<br> -overall app navigation done<br> -major codes merged into one<br> -UML, Storyboard Updates, and CRC cards update started<br> -addressed TA feedbacks|
 | Friday, November 8   |discord(5.5 hours) | Meeting Minutes between Tuesday and Friday including all members: 27 hours; UML, Storyboard Updates, and CRC cards update finished; updated the Project folder and Javadocs |
+| Tuesday, November 19    |Lab Time | -Demonstrated the app to the TA<br> -Don't display deviceID of entrants who are in the waiting list for an event<br> -Implement being able to certain number of events<br> -Make the create event button unclickable after the event is already created<br> -Use a date picker on android so it will show a calendar to pick the date from when creating an event<br> -Custom message to people to sign up for an event<br> -Send messages to all entrants on the waiting list<br> -Custom the notify button |
 | Tuesday, November 26    |Lab Time | -Talked the notifications being android notification instead of notifications in the app and how to further fix it<br> -Talked about the reminder of functionalities left to implement<br> -Get started on UML, CRC Cards, Storyboard, and Mockup<br> -Addressed TA feedback<br> |
 
 

@@ -1,8 +1,9 @@
 | **Main Activity**                                                                                      |                                                                                                       |
 |-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
-| - Manages the Main UI home screen with navigation bars at the bottom | - Profile                                                                                                | - Also checks if User has Admin Privileges|                                                                                                     |- Admin                                                                                              |
-|                                                                                                       | - Notifications                                                                                             |
+| - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - User                                                                                                 |
+|                                                                                                       | - Events                                                                                               |
+|                                                                                                       | - Settings                                                                                             |
 
 ---
 

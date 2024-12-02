@@ -5,6 +5,6 @@
 | Feedback          | "Some issues in the repository have not been tracked or updated"              | All Issues in repo are being tracked     |
 | Feedback    | "missing user stories"                   | All user stories are present now  |
 | Feedback | "TA feedback is not tracked in the repository"               | This page exists to address all TA feedback  |
-| Code base/prototype | "Occasional spots of poor style"              | TBD     |
+| Code base/prototype | "Occasional spots of poor style"              | Effort has been put in to improve code readability and reusability     |
 | Code base/prototype   | "Some commented out or unreachable code present"| All commented out or unreachable code is removed |
 | Documentation | "their corresponding Javadoc comments are not available as HTML files in the repository"              | JavaDoc HTML interface can be found [here](https://github.com/CMPUT301F24mikasa/Event-Lottery-App/tree/main/CMPUT301F24mikasa/app/docs)    |

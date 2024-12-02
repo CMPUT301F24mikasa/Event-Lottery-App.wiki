@@ -69,7 +69,7 @@
 
 ---
 
-### **Entrant**
+### **UserProfile**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | - Manage self profiles, including personal information such as name, email, and phone number. As well as profile images                                | - Settings                                                                                             |

@@ -7,3 +7,4 @@
 | Feedback | "TA feedback is not tracked in the repository"               | This page exists to address all TA feedback  |
 | Code base/prototype | "Occasional spots of poor style"              | TBD     |
 | Code base/prototype   | "Some commented out or unreachable code present"| All commented out or unreachable code is removed |
+| Documentation | "their corresponding Javadoc comments are not available as HTML files in the repository"              | TBD     |

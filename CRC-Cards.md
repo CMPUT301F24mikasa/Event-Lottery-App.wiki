@@ -62,7 +62,7 @@
 ### **Entrant**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage user profiles, including personal information and preferences.                                | - Settings                                                                                             |
+| - Manage self profiles, including personal information such as name, email, and phone number.                                | - Settings                                                                                             |
 | - Handle registration for events.                                                                      | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 

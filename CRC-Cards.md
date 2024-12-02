@@ -5,6 +5,8 @@
 | - Handles Admin Verification through deviceID    | - Events                             |
 |                                                  | - Admin                              |
 |                                                  | - Organizer                          |
+|                                                  |  - Notifications                       |
+
 
 ---
 

@@ -90,9 +90,9 @@
 ### **QRCodeDisplay**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Generates QR codes for events, including encoded details like event name and ID.                    | - Events                                                                                               |
-| - Allows organizers to download and share QR codes for participant access.                            | - Organizer                                                                                            |
-|                                                                                                        | - QR Code                                                                                              |
+| - Generates QR codes for events, including details like event name and ID.                    | - Events                                                                                               |
+| - Allows organizers to share QR codes for users to sign up                            | - Organizer                                                                                            |
+|                                                                                                        | - QRCodeScanner                                                                                              |
 
 
 ### **Organizer**

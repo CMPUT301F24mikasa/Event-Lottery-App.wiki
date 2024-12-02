@@ -1,4 +1,4 @@
-**Main Activity**
+### **Main Activity**
 | **Responsbilities**                                 | **Collaborators**                     |
 |--------------------------------------------------|---------------------------------------|
 | - Manages the main UI Home Screen and the navigation bar at the bottom | - UserProfile                        |

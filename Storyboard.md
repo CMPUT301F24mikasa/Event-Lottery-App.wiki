@@ -1,5 +1,5 @@
 
-![image](https://github.com/user-attachments/assets/5430d52e-1c88-44ef-920b-d8ad5e1e5017)
+![Profiles](https://github.com/user-attachments/assets/d3ff6e83-22c5-4925-9012-7b89f59f219c)
 
 ![events1](https://github.com/user-attachments/assets/9c8de48e-435a-492a-9cfc-61acbb49d8db)
 

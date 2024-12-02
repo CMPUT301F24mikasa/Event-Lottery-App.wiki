@@ -14,7 +14,7 @@
 | **Responsibilities**                                                                                      | **Collaborators**                                                                                      |
 |-----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - UserProfile                                                                                               |
-|                                                                                                           | - Events                                                                                            |
+|  - Users can choose to accept or decline notifications                                                                                                         | - Events                                                                                            |
 |                                                                                                           | - Settings                                                                                          |
 
 ---

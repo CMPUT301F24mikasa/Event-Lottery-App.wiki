@@ -1,6 +1,9 @@
 
 ![image](https://github.com/user-attachments/assets/5430d52e-1c88-44ef-920b-d8ad5e1e5017)
 
-![Events](https://github.com/user-attachments/assets/5c962450-8d9a-49c2-aa3a-7961e6ce6e93)
-![Notifications](https://github.com/user-attachments/assets/ab5ce06b-a5e2-43c7-b64e-539966bbe6de)
-![Admin](https://github.com/user-attachments/assets/a1bb2340-eb66-4af5-aeaf-84933bd31103)
+![events1](https://github.com/user-attachments/assets/9c8de48e-435a-492a-9cfc-61acbb49d8db)
+
+![Notifications1](https://github.com/user-attachments/assets/c9fe9c57-cc6a-4ab2-a729-29eb17404722)
+
+![admin1](https://github.com/user-attachments/assets/75f03652-e1bf-4893-92fe-12a139843848)
+

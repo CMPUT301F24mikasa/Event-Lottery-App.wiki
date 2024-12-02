@@ -13,7 +13,7 @@
 ### **Notification**
 | **Responsibilities**                                                                                      | **Collaborators**                                                                                      |
 |-----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - User                                                                                               |
+| - Organizers send notifications to entrants regarding event updates, lottery results, and cancellations. | - UserProfile                                                                                               |
 |                                                                                                           | - Events                                                                                            |
 |                                                                                                           | - Settings                                                                                          |
 

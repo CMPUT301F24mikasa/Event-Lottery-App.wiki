@@ -1,3 +1,15 @@
+| **Main Activity**                                                                                      |                                                                                                       |
+|-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
+| - Manages the Main UI home screen with navigation bars at the bottom | - Profile                                                                                                 | - Also checks if User has Admin Privileges
+|                                                                                                       | - Admin                                                                                              |
+|                                                                                                       | - Notifications                                                                                             |
+
+---
+
+
+
+
 | **Notification**                                                                                      |                                                                                                       |
 |-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
@@ -10,7 +22,7 @@
 | **Settings**                                                                                           |                                                                                                       |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
-| - Manage user-specific and event-specific settings, including notifications and device-based login preferences. | - User                                                                                                 |
+| - Manage user-specific and event-specific settings, including notifications and device-based login preferences. | - User                                                                                                 | 
 |                                                                                                        | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 

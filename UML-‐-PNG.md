@@ -1,1 +1,2 @@
-![Event Lottery App UML](https://github.com/user-attachments/assets/2965f7e0-af90-4163-9411-44eb8ac24a75)
+
+![Event Lottery App final UML](https://github.com/user-attachments/assets/ef3e5b66-b657-4478-ab6c-9977483aa3e2)

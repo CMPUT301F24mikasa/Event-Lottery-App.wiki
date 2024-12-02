@@ -71,11 +71,29 @@
 ### **QR Code**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Users can scan to view event details and join the waiting list.                                      | - User                                                                                                 |
-| - Hash data from the code will be stored in the organizers' database.                                  | - Events                                                                                               |
+| - Hash data from the code will be stored.                                      | - QRCodeScanner                                                                                                |
+|                                   | - Events                                                                                               |
 |                                                                                                        | - Organizer                                                                                            |
 
 ---
+
+### **QRCodeScanner**
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| - Scans QR codes to extract event details.                                                             | - User                                                                                                 |
+| - Validates the scanned QR code data before processing.                                                | - Events                                                                                               |
+|                                                                                                        | - QR Code                                                                                              |
+|                                                                                                        | - Organizer                                                                                            |
+
+---
+
+### **QRCodeDisplay**
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| - Generates QR codes for events, including encoded details like event name and ID.                    | - Events                                                                                               |
+| - Allows organizers to download and share QR codes for participant access.                            | - Organizer                                                                                            |
+|                                                                                                        | - QR Code                                                                                              |
+
 
 ### **Organizer**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |

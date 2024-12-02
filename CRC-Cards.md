@@ -28,6 +28,16 @@
 
 ---
 
+### **Organizer**
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| - Manage events, including creating and updating event details.                                        | - User                                                                                                 |
+| - Oversee participant selection and communication.                                                     | - Events                                                                                               |
+|                                                                                                        | - Notification                                                                                         |
+|                                                                                                        | - QR Code                                                                                              |
+
+---
+
 ### **Admin**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
@@ -94,13 +104,3 @@
 | - Allows organizers to share QR codes for users to sign up                            | - Organizer                                                                                            |
 |                                                                                                        | - QRCodeScanner                                                                                              |
 
-
-### **Organizer**
-| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
-|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage events, including creating and updating event details.                                        | - User                                                                                                 |
-| - Oversee participant selection and communication.                                                     | - Events                                                                                               |
-|                                                                                                        | - Notification                                                                                         |
-|                                                                                                        | - QR Code                                                                                              |
-
----

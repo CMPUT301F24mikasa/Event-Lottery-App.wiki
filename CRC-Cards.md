@@ -1,8 +1,7 @@
 | **Main Activity**                                                                                      |                                                                                                       |
 |-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
 | **Responsibilities**                                                                                  | **Collaborators**                                                                                      |
-| - Manages the Main UI home screen with navigation bars at the bottom | - Profile                                                                                                 | - Also checks if User has Admin Privileges
-|                                                                                                       | - Admin                                                                                              |
+| - Manages the Main UI home screen with navigation bars at the bottom | - Profile                                                                                                | - Also checks if User has Admin Privileges|                                                                                                     |- Admin                                                                                              |
 |                                                                                                       | - Notifications                                                                                             |
 
 ---

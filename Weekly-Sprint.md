@@ -69,4 +69,4 @@
 | Brandon |   JUnit, ManageEvent edit button bug fix|Ability to save EventPoster as an image. Update qrHash for event. Back button bug fixes for EventPoster and CreateEvent, Check for text input before allowing for event creation, fix save event poster |          |
 | Meesha  |update home screen for a more personalized experience (currently pretty blank(, more bug fixes, assist with updating storyboard and mockup  | delete notifications bug fix                                   |          |
 | Aditi   |update UML, storyboard, and mockup |Unjoin feature, reload notifications button visibility |          |
-| Nikita  |junit and changing the username to actual name and fixing deleting user from waitlist  |                                    |          |
+| Nikita  |junit and changing the username to actual name and fixing deleting user from waitlist  |          finished the junit, show name instead of device id, deletion from selected list, adnan did waiting list, and as well as fixed notification deletion                          |          |

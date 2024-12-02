@@ -22,7 +22,7 @@
 ### **Settings**
 | **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
 |--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| - Manage user-specific and event-specific settings, including notifications and device-based login preferences. | - User                                                                                                 | 
+| - Manage user-specific and event-specific settings, including notifications. | - User                                                                                                 | 
 |                                                                                                        | - Events                                                                                               |
 |                                                                                                        | - Notification                                                                                         |
 

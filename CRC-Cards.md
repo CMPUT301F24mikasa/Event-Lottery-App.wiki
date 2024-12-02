@@ -83,7 +83,7 @@
 | - Scans QR codes to view sign up screen                                                             | - User                                                                                                 |
 | - Validates the scanned QR code data before processing.                                                | - Events                                                                                               |
 |                                                                                                        | - QR Code                                                                                              |
-|                                                                                                        |                                                                                             |
+|                                                                                                                                                                                                 
 
 ---
 

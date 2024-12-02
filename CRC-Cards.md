@@ -104,3 +104,13 @@
 | - Allows organizers to share QR codes for users to sign up                            | - Organizer                                                                                            |
 |                                                                                                        | - QRCodeScanner                                                                                              |
 
+---
+
+### **Images**
+| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
+|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| - Hold Image data for profile images, event posters, and facility images                   | - UserProfile                                                                                              |
+|                        | - Events                                                                                         |
+|                                                                                                        | - Facility                                                                                              |
+
+

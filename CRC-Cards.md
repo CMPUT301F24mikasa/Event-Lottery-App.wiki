@@ -72,9 +72,3 @@
 |                                                                                                        | - QR Code                                                                                              |
 
 ---
-
-| **Attendee**                                                                                           |                                                                                                       |
-|--------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Responsibilities**                                                                                   | **Collaborators**                                                                                      |
-| - Manage attendee-specific information.                                                                | - User                                                                                                 |
-| - Track registration and participation in events.                                                      | - Events                                                                                               |

@@ -2,7 +2,7 @@
 
 | **Category**       | **Feedback Comments**                                      | **Changes Made**                                |
 |---------------------|--------------------------------------------------|------------------------------------------------|
-| Feedback          | "Some issues in the repository have not been tracked or updated"              | All Issues in repo are being tracked     |
+| Feedback          | "Some issues in the repository have not been tracked or updated"              | All Issues in repo are being tracked [here](https://github.com/CMPUT301F24mikasa/Event-Lottery-App/issues)     |
 | Feedback    | "missing user stories"                   | All user stories are present now  |
 | Feedback | "TA feedback is not tracked in the repository"               | This page exists to address all TA feedback  |
 | Code base/prototype | "Occasional spots of poor style"              | Effort has been put in to improve code readability and reusability     |
